@@ -1,0 +1,5 @@
+pillow>=11.3
+streamlit>=1.45
+pandas>=2.0
+# Optional: iPhone HEIC support
+# pillow-heif>=0.18
